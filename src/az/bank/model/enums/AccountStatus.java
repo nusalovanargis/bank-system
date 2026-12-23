@@ -1,4 +1,7 @@
 package az.bank.model.enums;
 
-public class AccountStatus {
+public enum AccountStatus {
+    ACTIVE,
+    BLOCKED,
+    CLOSED
 }

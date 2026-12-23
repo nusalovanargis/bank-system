@@ -1,4 +1,5 @@
 package az.bank.model;
 
-public class InterestBearing {
+public interface InterestBearing {
+    double calculateInterest();
 }

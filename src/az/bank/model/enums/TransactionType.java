@@ -1,4 +1,8 @@
 package az.bank.model.enums;
 
-public class TransactionType {
+public enum TransactionType {
+    DEPOSIT,
+    WITHDRAW,
+    TRANSFER,
+    INTEREST
 }
