@@ -35,7 +35,7 @@ public class InputHelper {
             try {
                 return Double.parseDouble(line);
             } catch (NumberFormatException e) {
-                System.out.println("❌ Zəhmət olmasa, düzgün rəqəm daxil edin.");
+                System.out.println("Zəhmət olmasa, düzgün rəqəm daxil edin.");
             }
         }
     }
@@ -47,7 +47,7 @@ public class InputHelper {
             if (!line.isEmpty()) {
                 return line;
             }
-            System.out.println("❌ Boş dəyər qəbul olunmur.");
+            System.out.println("Boş dəyər qəbul olunmur.");
         }
     }
 }
